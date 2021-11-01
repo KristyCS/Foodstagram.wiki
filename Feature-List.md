@@ -17,6 +17,7 @@
 
 ## Following & Photo feed
 1. Logged in user can follow/unfollow other users.
+2. Logged in user can see the list of followers and followings.
 
 Bonus Features:
 1. When user post a new image, he can attach tags to image.
