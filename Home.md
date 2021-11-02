@@ -9,4 +9,4 @@ This is the list of features needed for the minimum viable product, MVP.
 ## [User Story](https://github.com/KristyCS/InstagramClone/wiki/User-Story)
 This is the list of user stories and their respective acceptance criteria.
 
-Data Schema
+## [Database Schema](https://github.com/KristyCS/InstagramClone/wiki/Database-Schema)
