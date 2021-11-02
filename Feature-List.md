@@ -1,6 +1,7 @@
-## User Authentication
-1. User can sign up/ login / logout Instagram.
-2. User can login as Demo User as well.
+## New account creation, log in, log out, and guest/demo login
+  * Users can sign up, log in, and log out.
+  * New users can browse the site as a demo user that can do anything that a regular user can
+  * Users can't use certain features without logging in (like posting new images, commenting, and liking posts ).
 
 ## Images
 1. Logged in user can create new image with description, edit and delete their images or description.
