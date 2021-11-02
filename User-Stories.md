@@ -58,8 +58,8 @@
 
 * As a registered user 
   * I want the option to follow other users. 
-  * Clicking on a users follow button will follow that user.
-  * Once a user is followed any new post made by them will appear on my Photo Feed. 
+   * Clicking on a users follow button will follow that user.
+   * Once a user is followed any new post made by them will appear on my Photo Feed. 
  
 
 
