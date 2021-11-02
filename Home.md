@@ -1,7 +1,12 @@
 Welcome to the InstagramClone wiki!
 
-## [Feature List](https://github.com/KristyCS/InstagramClone/wiki/Feature-List)
-## [User Story](https://github.com/KristyCS/InstagramClone/wiki/User-Story)
+## What is XXXXX?
+XXXX is a social media platform for ... 
 
+## [MVP Features List](https://github.com/KristyCS/InstagramClone/wiki/Feature-List)
+This is the list of features needed for the minimum viable product, MVP.
+
+## [User Story](https://github.com/KristyCS/InstagramClone/wiki/User-Story)
+This is the list of user stories and their respective acceptance criteria.
 
 Data Schema
