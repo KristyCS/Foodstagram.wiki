@@ -20,7 +20,7 @@
  * Logged in user can follow/unfollow other users.
  * Logged in user can see the list of followers and followings.
 
-Bonus Features:
+## Bonus Features:
  * Search:
    * Logged in user can search by username and hashtags.
  * Direct Messages:
