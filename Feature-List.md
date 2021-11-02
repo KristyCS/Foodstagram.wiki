@@ -21,8 +21,11 @@
  * Logged in user can see the list of followers and followings.
 
 ## Bonus Features:
- * Search:
-   * Logged in user can search by username and hashtags.
- * Direct Messages:
-   * Logged in users that are following each other can send direct messages.
+* Hashtags:
+  * Clicking on a hashtag will take the user to a page that displays all the posts containing that hashtag.
+* Direct Messages:
+  * Logged in users that are following each other can send direct messages.
+* Search:
+  * Logged in user can search by username and hashtags.
+
   
