@@ -1,6 +1,9 @@
 ## Images
-### Create new image
-1. An authorized user can 
+* As an authorized user, I can:
+  * View all images of other users
+    * A list of images acc
+  * Create new post 
+    *
 
 ## Comments
 * As a logged in user, I can:
