@@ -1,3 +1,14 @@
+## User
+* As an unregistered user, I want to be able to sign up for the website via a sign-up form.
+  * When I'm on the /register page:
+  * I would like to be able to enter my first name, last name, email, username, and preferred password on a clearly laid out form.
+  * I would like the website to log me in upon successful completion of the sign-up form.
+  * So that I can seamlessly access the site's functionality
+  * I would like the option to be able to edit my profile after creation such as password change or email.
+* When I enter invalid data on the sign-up form:
+  * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
+  * So that I can try again without needing to refill forms I entered valid data into.
+
 ## Images
 * As an authorized user, I can:
   * View all images of other users
