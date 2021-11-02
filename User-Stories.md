@@ -11,10 +11,13 @@
 
 ## Images
 * As an authorized user, I can:
-  * View all images of other users
-    * A list of images acc
-  * Create new post 
-    *
+  * Create new post with captions and hashtags. 
+    * By clicking the `Create new post` button in the top navigation bar, a form should pop up. 
+    * Upload images from computer(required), optional to fill out captions and hashtags.
+    * A new post should be created by clicking submit button. 
+  * Edit an existed post.
+    * Edit button should be accessed in my_profile page, beside each post.
+   
 
 ## Comments
 * As a logged in user, I can:
