@@ -21,6 +21,8 @@
  * Logged in user can see the list of followers and followings.
 
 Bonus Features:
- * When user post a new image, he can attach tags to image.
- * Logged in users can sent messages to other users.
- * All users can search images based on tags and user names. 
+ * Search:
+   * Logged in user can search by username and hashtags.
+ * Direct Messages:
+    * Logged in users that are following each other can send direct messages.
+  
