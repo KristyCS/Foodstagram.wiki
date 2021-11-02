@@ -62,6 +62,6 @@
 
 ## Photo Feed
 
-* As a regustered user, I want posts made by anyone that I am following to populate my Photo Feed. 
+* As a registered user, I want posts made by anyone that I am following to populate my Photo Feed. 
    * I would like to be able to select a photo from my Photo Feed and be able to like and comment.
 
