@@ -17,8 +17,8 @@
 | Column Name       | Data Type     | Details               |
 | --------------    | ------------- | --------------------- |
 | id                | integer       | not null, primary key |
-| user_id           | integer       | not null, unique      |
-| follower_id       | integer       | not null, unique      |
+| user_id           | integer       | not null,             |
+| follower_id       | integer       | not null,             |
 | createdAt         | datetime      | not null              |
 | updatedAt         | datetime      | not null              |
 
