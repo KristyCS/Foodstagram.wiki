@@ -33,6 +33,8 @@
   * Write a comment on an image
     * When I click on an image, I can write a comment in the input field located at the bottom of the comments panel
     * I can post my comment by clicking on the Post button on the right end of the comment input field
+  * Edit a comment on an  image:
+    * When I click on the Edit button below the comment, an edit box/modal opens with the comment in it for editing
   * Delete my comment from an image
     * When I click on the Delete button below the comment, the comment should be permanently removed from the image		
   * Delete another user's comment from my image
