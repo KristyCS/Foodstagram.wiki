@@ -1,3 +1,11 @@
 # Database Scheme
 
-## Users
+## users
+
+## user_followers
+
+## photos
+
+## comments
+
+## likes
