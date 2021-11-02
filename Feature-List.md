@@ -22,7 +22,7 @@
 
 Bonus Features:
  * Search:
-      * Logged in user can search by username and hashtags.
+      ** Logged in user can search by username and hashtags.
  * Direct Messages:
-      * Logged in users that are following each other can send direct messages.
+      ** Logged in users that are following each other can send direct messages.
   
