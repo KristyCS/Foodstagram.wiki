@@ -11,6 +11,7 @@
 
 ## Images
 * As an authorized user, I can:
+  * View all posts from my following. 
   * Create new post with captions and hashtags. 
     * By clicking the `Create new post` button in the top navigation bar, a form should pop up. 
     * Upload images from computer(required), optional to fill out captions and hashtags.
@@ -22,7 +23,9 @@
     * After editing, the post get updated by clicking update button.
   * Delete an existed post.
     * Delete button should be accessed in my_profile page, beside each post.
-    * By clicking delete button, the specified post should be
+    * By clicking delete button, the specified post should be deleted from database.
+* As a general user, I can:
+  * View all post reversely ordered by time sequence.
 ## Comments
 * As a logged in user, I can:
   * Read all comments on an image
