@@ -34,6 +34,16 @@
     * When I click on the red-colored heart button to the right of the comment, its color should change to white, indicating that I have removed my like from the comment
       * The total number of likes for the comment should decrease by 1
 
+## Likes
+
+* As an unregistered user 
+  * I would like to see posts with a ‘like’ counter to know how much recognition and traction the post has gotten.
+* As a registered user
+  * I want to see specific users that liked what content if I choose to do so
+  * I should be able to give a content my seal of approval or like through a visible button close to the post interaction area.
+  * If I accidentally liked a content I want to be able to remove my like making my like a unique count.
+
+
 ## Following
 
 * As a registered user, I want the option to follow other users. 
