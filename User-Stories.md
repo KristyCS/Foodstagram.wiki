@@ -17,8 +17,12 @@
     * A new post should be created by clicking submit button. 
   * Edit an existed post.
     * Edit button should be accessed in my_profile page, beside each post.
-   
-
+    * By clicking edit button, a form with current image_url, captions and hashtags will pop up.
+    * All fields in the form is editable. User can replace new image, edit captions or hashtags.
+    * After editing, the post get updated by clicking update button.
+  * Delete an existed post.
+    * Delete button should be accessed in my_profile page, beside each post.
+    * By clicking delete button, the specified post should be
 ## Comments
 * As a logged in user, I can:
   * Read all comments on an image
