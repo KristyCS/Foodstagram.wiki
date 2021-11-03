@@ -72,9 +72,11 @@
 | --------------    | ------------- | --------------------- |
 | id                | integer       | not null, primary key |
 | user_id           | integer       | not null, foreign key |
-| photo_id          | integer       | not null, foreign key |
+| post_id           | integer       | foreign key           |
+| comment_id        | integer       | foreign key           |
 | createdAt         | datetime      | not null              |
 | updatedAt         | datetime      | not null              |
 
 * user_id references users
-* photo_id references photos
+* posts_id references posts
+* comment_id references comments
