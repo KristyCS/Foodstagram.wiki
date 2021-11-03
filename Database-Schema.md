@@ -24,6 +24,9 @@
 | createdAt         | datetime      | not null              |
 | updatedAt         | datetime      | not null              |
 
+* user_id references users
+* follower_id references user_followers
+
 ## photos
 
 | Column Name       | Data Type     | Details               |
@@ -35,6 +38,8 @@
 | createdAt         | datetime      | not null              |
 | updatedAt         | datetime      | not null              |
 
+* user_id references users
+
 ## comments
 
 | Column Name       | Data Type     | Details               |
@@ -45,7 +50,7 @@
 | createdAt         | datetime      | not null              |
 | updatedAt         | datetime      | not null              |
 
-
+* user_id references users
 
 ## likes
 
@@ -56,3 +61,6 @@
 | photo_id          | integer       | not null, foreign key |
 | createdAt         | datetime      | not null              |
 | updatedAt         | datetime      | not null              |
+
+* user_id references users
+* photo_id references photos
