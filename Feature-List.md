@@ -3,7 +3,7 @@
   * New users can browse the site as a demo user that can do anything that a regular user can
   * Users can't use certain features without logging in (like posting new images, commenting, and liking posts ).
 
-## Post
+## Posts
  * Logged in user can create new image with description, edit and delete their images or description.
  * All users can view all images with description.
 
