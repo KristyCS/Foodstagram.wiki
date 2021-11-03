@@ -58,11 +58,13 @@
 | --------------    | ------------- | --------------------- |
 | id                | integer       | not null, primary key |
 | user_id           | integer       | not null, foreign key |
+| post_id           | integer       | not null, foreign key |         
 | content           | string        | not null              |
 | createdAt         | datetime      | not null              |
 | updatedAt         | datetime      | not null              |
 
 * user_id references users
+* post_id references posts
 
 ## likes
 
