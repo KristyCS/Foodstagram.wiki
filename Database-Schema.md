@@ -25,7 +25,7 @@
 | updatedAt         | datetime      | not null              |
 
 * user_id references users
-* follower_id references user_followers
+* follower_id references users
 
 ## posts
 
