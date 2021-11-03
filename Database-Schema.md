@@ -27,18 +27,30 @@
 * user_id references users
 * follower_id references user_followers
 
-## photos
+## posts
 
 | Column Name       | Data Type     | Details               |
 | --------------    | ------------- | --------------------- |
 | id                | integer       | not null, primary key |
 | user_id           | integer       | not null, foreign key |
-| photo_url         | string        | not null              |
 | discription       | string        | not null              |
 | createdAt         | datetime      | not null              |
 | updatedAt         | datetime      | not null              |
 
 * user_id references users
+
+## photos
+
+| Column Name       | Data Type     | Details               |
+| --------------    | ------------- | --------------------- |
+| id                | integer       | not null, primary key |
+| post_id           | integer       | not null, foreign key |
+| photo_url         | string        | not null              |
+| createdAt         | datetime      | not null              |
+| updatedAt         | datetime      | not null              |
+
+* post_id references posts
+
 
 ## comments
 
