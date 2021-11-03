@@ -1,3 +1,3 @@
-S3_BUCKET_NAME=<your bucket name>
-S3_ACCESS_KEY=<your aws access key>
-S3_SECRET_ACCESS_KEY=<your aws secret access key>
+S3_BUCKET_NAME='foodstagramdev'
+S3_ACCESS_KEY='AKIAWKYI2TJIBKB5TAPA'
+S3_SECRET_ACCESS_KEY='HjhXBk2pa02ZqLJ4q3CgIHla0GAydkvRE1FbzngB'
