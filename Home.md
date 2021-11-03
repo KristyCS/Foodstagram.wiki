@@ -12,4 +12,4 @@ This is the list of user stories and their respective acceptance criteria.
 ## [Database Schema](https://github.com/KristyCS/InstagramClone/wiki/Database-Schema)
 
 
-## AWS notes
+## [AWS Notes](https://github.com/KristyCS/Foodstagram/wiki/AWS-Notes)
