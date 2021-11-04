@@ -1,15 +1,27 @@
 # User
-* GET /user - Fetches user info upon login
-* POST /user - Adds a user to the database
-* PUT /user/:id - Edits existing user info
+* GET /users - Fetches user info upon login
+* POST /users - Adds a user to the database
+* PUT /users/:id - Edits existing user info
 
 # Post
-* GET /post - Fetches posts and corresponding images, comments, and likes table.
-* GET /post/:id - Fetches specific post corresponding images, comments, and likes table.
-* POST /post - Adds a new post to the database
-* PUT /post/:id - edits existing post info
-* DELETE /post/:id - Destroys an existing post in the database
+* GET /posts - Fetches posts and corresponding images, comments, and likes table.
+* GET /posts/:id - Fetches specific post corresponding images, comments, and likes table.
+* POST /posts - Adds a new post to the database
+* PUT /posts/:id - edits existing post info
+* DELETE /posts/:id - Destroys an existing post in the database
 
 # Comment
-* POST /post/:id/comment - adds a new comment to the corresponding post
-* PUT /post/:id/comment/:id - edits an existing comment
+* POST /posts/:id/comments - adds a new comment to the corresponding post
+* PUT /posts/:id/comments/:id - edits an existing comment
+* DELETE /posts/:id/comments/:id - deletes an existing comment
+
+# Likes
+* GET /posts/:id/likes - fetches all likes
+* POST /posts/:id/likes - adds a like
+* DELETE /posts/:id/likes - deletes a like
+
+# Followers
+* GET /users/:id/followers - fetches all followers pertaining to a user
+* GET /users/:id/following - fetches all users the corresponding users follows
+* POST /users/:id/followers - creates a new one way follow relationship between two users
+* DELETE /users/:id/followers - deletes a follow relationship
