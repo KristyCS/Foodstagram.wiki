@@ -6,11 +6,11 @@
 | -------------- | ------------- | ---------------------   |
 | id             | integer       | not null, primary key   |
 | username       | string        | not null, unique        |
+| full_name      | string        |                         |
 | email          | string        | not null, unique        |
 | hashedPassword | string        | not null                |
-| about          | text          |                         |
-| full_name      | string        |                         |
 | profile_photo  | string        |                         |
+| about          | text          |                         |
 | private        | boolean       | not null, default=False |        ​
 | createdAt      | datetime      | not null                |
 | updatedAt      | datetime      | not null                |
