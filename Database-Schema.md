@@ -1,4 +1,8 @@
-# Database Scheme
+Database Schema for the Foodstagram project.
+
+## Schema snapshot
+
+![](https://res.cloudinary.com/lpriya/image/upload/v1636059506/Foodstagram/db-schema_wgem1k.png)
 
 ## users
 
