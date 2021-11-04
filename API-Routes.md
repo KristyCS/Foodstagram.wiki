@@ -16,9 +16,12 @@
 * DELETE /posts/:id/comments/:id - deletes an existing comment
 
 # Likes
-* GET /posts/:id/likes - fetches all likes
-* POST /posts/:id/likes - adds a like
-* DELETE /posts/:id/likes - deletes a like
+* GET /posts/:id/likes - fetches all likes in a post
+* GET /comments/:id/likes - fetches all likes in a comment
+* POST /posts/:id/likes - adds a like to a post
+* POST /comments/:id/likes - adds a like to a comment
+* DELETE /posts/:id/likes - deletes a like to a post
+* DELETE /comments/:id/likes deletes a like to a comment
 
 # Followers
 * GET /users/:id/followers - fetches all followers pertaining to a user
