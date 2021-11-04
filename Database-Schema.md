@@ -17,13 +17,14 @@
 
 ## user_followers
 
-| Column Name       | Data Type     | Details               |
-| --------------    | ------------- | --------------------- |
-| id                | integer       | not null, primary key |
-| user_id           | integer       | not null, foreign key |
-| follower_id       | integer       | not null, foreign key |
-| createdAt         | datetime      | not null              |
-| updatedAt         | datetime      | not null              |
+| Column Name       | Data Type     | Details                 |
+| --------------    | ------------- | ---------------------   |
+| id                | integer       | not null, primary key   |
+| user_id           | integer       | not null, foreign key   |
+| follower_id       | integer       | not null, foreign key   |
+| confirmed         | boolean       | not null, default=False |  
+| createdAt         | datetime      | not null                |
+| updatedAt         | datetime      | not null                |
 
 * user_id references users
 * follower_id references users
@@ -34,7 +35,7 @@
 | --------------    | ------------- | --------------------- |
 | id                | integer       | not null, primary key |
 | user_id           | integer       | not null, foreign key |
-| discription       | string        | not null              |
+| description       | string        | not null              |
 | createdAt         | datetime      | not null              |
 | updatedAt         | datetime      | not null              |
 
@@ -79,5 +80,5 @@
 | updatedAt         | datetime      | not null              |
 
 * user_id references users
-* posts_id references posts
+* post_id references posts
 * comment_id references comments
