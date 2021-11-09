@@ -24,7 +24,7 @@
 * DELETE /comments/:id/likes deletes a like to a comment
 
 # Followers
-* GET /users/:id/followers - fetches all followers pertaining to a user
-* GET /users/:id/following - fetches all users the corresponding users follows
+* GET /users/:username/followers - fetches all followers pertaining to a user
+* GET /users/:username/following - fetches all users the corresponding users follows
 * POST /users/:id/followers - creates a new one way follow relationship between two users
 * DELETE /users/:id/followers - deletes a follow relationship
