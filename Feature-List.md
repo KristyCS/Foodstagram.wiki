@@ -1,24 +1,28 @@
-## New account creation, log in, log out, and guest/demo login
+## Authentication
   * Users can sign up, log in, and log out.
   * New users can browse the site as a demo user that can do anything that a regular user can
-  * Users can't use certain features without logging in (like posting new images, commenting, and liking posts ).
+  * Users can't use certain features without logging in (like create an event or register an event).
 
-## Posts
- * Logged in user can create new image with description, edit and delete their images or description.
- * All users can view all images with description.
+## Events
+ * Logged in user can view his events on calendar.
+ * Logged in user can create a new event.
+ * Logged in user can update an existing event.
+ * Logged in user can delete an existing event.
 
-## Comments
- * Logged in user can comment on a specified post with description.
- * Logged in user can edit/delete his comments.
- * All user can view all comments.
+## RSVPS
+ * Logged in user can view his reservation.
+ * Logged in user can register a specified event.
+ * Logged in user can edit his reservation.
+ * Logged in user can delete his reservation.
 
-## Likes
- * Logged in user can like or remove like a specified image.
- * All users can view the numbers of likes of a specified image.
+## Search
+ * All users can search events by city.
+ * All users can search events by state.
+ * All users can search events by theme.
 
-## Following & Photo feed
- * Logged in user can follow/unfollow other users.
- * Logged in user can see the list of followers and followings.
+## Photos
+ * Logged in user can post photos to the event he participated.
+ * Logged in user can post photos to the event he hosted.
 
 ## Bonus Features:
 * Hashtags:
