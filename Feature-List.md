@@ -25,11 +25,9 @@
  * Logged in user can post photos to the event he hosted.
 
 ## Bonus Features:
-* Hashtags:
-  * Clicking on a hashtag will take the user to a page that displays all the posts containing that hashtag.
-* Direct Messages:
-  * Logged in users that are following each other can send direct messages.
-* Search:
-  * Logged in user can search by username and hashtags.
+* Google Map:
+  * All users can view the google map in the Event detail page.
+* Friends Requests:
+  * Logged in users can sent adding friends request to other user.
 
   
